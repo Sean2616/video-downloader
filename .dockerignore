@@ -1,0 +1,6 @@
+.git
+__pycache__
+*.pyc
+downloads
+cookies.txt
+.env

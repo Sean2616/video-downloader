@@ -173,6 +173,10 @@ def extract_available_resolutions(formats):
 
     return resolutions
 
+@app.route('/healthz')
+def healthz():
+    return jsonify({'ok': True})
+
 @app.route('/')
 def index():
     return render_template('index.html')
